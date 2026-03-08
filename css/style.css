@@ -1,0 +1,178 @@
+
+#section.section1 {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 8%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#section .section-content {
+    margin-top: -5%;
+}
+#section .section-content,
+#section .section-img {
+
+    width: 49%;
+    display: inline-block;
+    vertical-align: top;
+}
+img {
+    width: 54%;
+    display: block;
+    border-radius: 15px;
+}
+.section-tittle {
+    font-size: 50px ;
+}
+.section-p {
+    line-height: 1.7;
+}
+.button1-section {
+    background-color: black;
+    border: 1px solid black;
+    color:white;
+    padding: 3%;
+    border-radius: 7px;
+}
+.button2-section {
+    color: black;
+    background-color: white;
+    border-color: rgb(237, 230, 230);
+    border-width:1px ;
+    padding:3%;
+    margin-left: 1%;
+    border-radius: 7px;
+}
+.spa {
+    margin-left: -5%;
+}
+.sp1 {
+    margin-left: 6%;
+}
+
+/*==================================================================*/
+
+.section2-text {
+    text-align: center;
+}
+.section2-text .section2-paragh {
+    margin-bottom: 5%;
+    font-size: 19px;
+    line-height: 1.7;
+}
+.section2-tittle {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#section2-id.section2-class {
+    margin-top: 10%;
+}
+.section2-part2 {
+    width: 80%;
+    margin: 0px auto;
+}
+
+.section2-part2-shap1,
+.section2-part2-shap2,
+.section2-part2-shap3 {
+    float: left;
+    margin-left: 3%;
+    width:calc(91% / 3) ;
+    border-radius: 15px;
+}
+.section2-part2-shap1 {
+    background-color: #DBEAFE;
+}
+.section2-part2-shap2 {
+    background-color: #D0FAE5;
+}
+.section2-part2-shap3 {
+    background-color: #F3E8FF;
+}
+.clear {
+    clear: both;
+}
+.paragh-border {
+    text-align: center;
+    width: 15%;
+    background-color: white;
+    border: 12px solid white;
+    border-radius: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 11%;
+}
+
+.shap1 {
+    height: 37px;
+    width: 18%;
+    border: solid rgb(43, 43, 233);
+    border-width: 7px 0px;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 12%;
+    background-color: rgb(43, 43, 233);
+}
+.textalgin {
+    text-align: center;
+}
+
+.paragh1 {
+    padding: 0% 5% ;
+}
+
+.shap2 {
+     height: 37px;
+    width: 18%;
+    border: 10px solid #059669;
+    border-width: 7px 0px;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 12%;
+    background-color: #059669;
+}
+
+.paragh-border2 {
+    text-align: center;
+    width: 15%;
+    background-color: white;
+    border: 15px solid white;
+    border-radius: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 9%
+}
+.shap3 {
+    height: 37px;
+    width: 18%;
+    border: solid #7E22CE;
+    border-width: 7px 0px;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 12.2%;
+    background-color: #7E22CE
+}
+.paragh-border3 {
+   text-align: center;
+    width: 15%;
+    background-color: white;
+    border: 12px solid white;
+    border-radius: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 11%;
+}
+
+.margin-bottomm {
+    margin-bottom: 9.5%;
+}
+
+.font-fa-and-weight {
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+}
